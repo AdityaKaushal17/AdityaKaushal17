@@ -1,7 +1,7 @@
 <h2>Hi, I'm Kaushal 👋</h2>
 
 <p>
-I contribute to <b>Bitcoin infrastructure in Rust</b>. I'm a final-year undergrad at <b>IIT Roorkee</b>.
+I contribute to <b>web3 space (bitoin,ethereum)</b>. I'm a undergrad at <b>IIT Roorkee</b>.
 </p>
 
 - 🔧 Most of my recent work fixes things that broke with **Bitcoin Core 32**. I found that its wallet RPCs now return PSBTv2 and fixed it in rust-payjoin. I also started Core 32 support in `corepc` (the maintainer finished it in one PR and credited my initial work) and in `bitcoind-async-client`.
