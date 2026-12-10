@@ -4,9 +4,12 @@
 I contribute to <b>web3 space (bitoin,ethereum)</b>. I'm a undergrad at <b>IIT Roorkee</b>.
 </p>
 
-- 🔧 Most of my recent work fixes things that broke with **Bitcoin Core 32**. I found that its wallet RPCs now return PSBTv2 and fixed it in rust-payjoin. I also started Core 32 support in `corepc` (the maintainer finished it in one PR and credited my initial work) and in `bitcoind-async-client`.
-- 🕶️ I've been working through **Silent Payments (BIP-352)**. I wrote my own sender and scanner against the official test vectors and use them to test other people's BIP-352 work.
-- 🌱 I'm working on **Floresta** (Utreexo node), cleaning up lints one crate at a time.
+
+- 🔧 Bitcoin Core 32 support: rust-payjoin, corepc, bitcoind-async-client
+- 🕶️ Silent Payments (BIP-352): my own sender + scanner
+- 🌱 Floresta (Utreexo node)
+- ⟠ Ethereum: agentic DeFi at ETHGlobal
+- 🤖 Exploring agent harnesses, MCP, evals
 - 🧰 Background: backend and AI systems in Python/FastAPI, deployed with Docker.
 
 📫 [X](https://x.com/kaushaladitya17) · [LinkedIn](https://www.linkedin.com/in/aditya-kaushal-931a78297/) · adityakaushal828@gmail.com
